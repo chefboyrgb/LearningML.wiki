@@ -1,0 +1,1 @@
+[Using Linest function in Excel for quick Linear Regression](https://www.youtube.com/watch?v=6wbcPbYbq6M)
